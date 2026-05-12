@@ -1,0 +1,1 @@
+import{b as o}from"./chunk-VMLVEYX2.js";import{execFile as l}from"node:child_process";async function $(s,e,i={}){let n=await s;i.cwd?o.info(`"${n} ${e.join(" ")}" in ${i.cwd}`):o.info(`"${n} ${e.join(" ")}"`);let{promise:c,resolve:m,reject:f}=Promise.withResolvers();return l(n,e,{...i,encoding:"utf8"},(t,g,r)=>{t||r?f(t||r):m(g.trim())}),c}export{$ as execute};
